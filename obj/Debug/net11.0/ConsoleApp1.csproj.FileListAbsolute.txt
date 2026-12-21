@@ -14,3 +14,4 @@ C:\Users\manav\Desktop\PropVivo code\ConsoleApp1\obj\Debug\net11.0\ConsoleApp1.p
 C:\Users\manav\Desktop\PropVivo code\ConsoleApp1\obj\Debug\net11.0\ConsoleApp1.genruntimeconfig.cache
 C:\Users\manav\Desktop\PropVivo code\ConsoleApp1\obj\Debug\net11.0\ref\ConsoleApp1.dll
 C:\Users\manav\Desktop\PropVivo code\ConsoleApp1\obj\Debug\net11.0\ConsoleA.CB28C8CC.Up2Date
+C:\Users\manav\Desktop\PropVivo code\ConsoleApp1\obj\Debug\net11.0\ConsoleApp1.sourcelink.json
