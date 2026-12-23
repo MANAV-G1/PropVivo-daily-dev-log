@@ -18,9 +18,29 @@
 ////hero.Health = 999;
 //Console.WriteLine(hero.Health);
 
-Warrior w = new("THOR");
-Mage m = new("Merlin");
-w.HeavySlash();
-m.CastFireBall();
+//Warrior w = new("THOR");
+//Mage m = new("Merlin");
+//w.HeavySlash();
+//m.CastFireBall();
+//w.Attack(40);
 
-w.Attack(40);
+List<Character> squad = new()
+{
+    new Warrior("Thor"),
+    new Mage("Merlin"),
+    new Dragon("Smaug")
+};
+
+foreach (Character c in squad)
+{
+    c.Attack();
+
+    if (c is IFlyable flyer)
+    {
+        flyer.Fly();
+    }
+
+    c.TakeDamage(25);
+
+    Console.WriteLine($"HP left: {c.Health}");
+}
