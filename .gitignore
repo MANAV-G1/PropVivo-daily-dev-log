@@ -1,15 +1,13 @@
+
 # Visual Studio files
 .vs/
-*.user
 *.suo
+*.user
 
 # .NET build output
-bin/
-obj/
-
-# IDE files
-.idea/
+**/bin/
+**/obj/
 
 # Temporary files
-*.log
 *.tmp
+*.log
