@@ -1,4 +1,4 @@
-#:property PublishAot=false
+// #:property PublishAot=false
 using System;
 
 class Program
