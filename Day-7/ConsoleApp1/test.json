@@ -1,0 +1,10 @@
+﻿{
+    "Id": 01
+    "Name": "Manav"
+    "Sec": "D"
+    "Age": 20
+    "Present": True
+    "Skills": [ "C#", "JAVA", "GIT", "GitHub" ]
+
+
+}
